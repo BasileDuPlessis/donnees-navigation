@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Les données de navigation – Projet SNT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="progres"></div>
+  <nav id="points" aria-label="Sections"></nav>
+
+  <nav class="menu" id="menu">
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span class="traits"><i></i><i></i><i></i></span><em>Menu</em>
+    </button>
+    <div class="panneau">
+      <a href="#accueil" class="logo">Données de navigation</a>
+      <a href="#cestquoi">1. C'est quoi ?</a>
+      <a href="#demo">★ Ton navigateur te connaît</a>
+      <a href="#fluidifier">2. Améliorer la navigation</a>
+      <a href="#schema">★ Le voyage d'un cookie</a>
+      <a href="#publicite">3. Cibler la publicité</a>
+      <a href="#chiffres">★ Chiffres clés</a>
+      <a href="#optimiser">4. Optimiser les sites web</a>
+      <a href="#definitions">5. Définitions</a>
+      <a href="#conclusion">Conclusion et sources</a>
+    </div>
+  </nav>
+
+  <!-- ACCUEIL -->
+  <header id="accueil" class="section hero" style="--bg: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=70')">
+    <div class="contenu centre">
+      <p class="etiquette">Projet SNT – Seconde</p>
+      <h1>Les données de navigation</h1>
+      <p class="intro">Les données de navigation servent principalement à <strong>améliorer votre expérience utilisateur</strong>, à <strong>optimiser le fonctionnement des sites web</strong> et à permettre le <strong>ciblage publicitaire</strong>.</p>
+      <p>Chaque fois que vous consultez internet, votre navigateur et les sites visités enregistrent des informations (historique, cookies, <span class="def" tabindex="0" data-def="Espace de stockage temporaire sur votre appareil.">cache</span>) qui répondent à plusieurs objectifs précis.</p>
+      <a class="bouton" href="#cestquoi">Découvrir ↓</a>
+      <p class="auteurs">Réalisé par : <!-- À MODIFIER --> Paul, Augustin et Gabriel</p>
+    </div>
+  </header>
+
+  <!-- 1. C'EST QUOI -->
+  <section id="cestquoi" class="section" style="--bg: url('https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1800&q=70')">
+    <div class="contenu">
+      <span class="numero">1</span>
+      <h2>C'est quoi, les données de navigation&nbsp;?</h2>
+      <p class="texte-large">Ce sont toutes les <strong>traces qu'on laisse quand on va sur internet</strong>. À chaque fois qu'on va sur un site, qu'on regarde une vidéo ou qu'on clique sur un lien, notre téléphone enregistre tout. Par exemple, quand on va sur YouTube ou sur TikTok, il retient qu'on y est allé, à quelle heure, et combien de temps on est resté.</p>
+      <h3 class="sous-titre">Trois types de données</h3>
+      <div class="cartes">
+        <article class="carte">
+          <h3>🕘 L'historique</h3>
+          <p>C'est tout simplement la liste des sites qu'on a visités.</p>
+        </article>
+        <article class="carte">
+          <h3>🍪 Les cookies</h3>
+          <p>Ce sont des petits fichiers que les sites mettent sur notre téléphone. Ils servent à retenir qu'on est connecté, ce qu'on a mis dans notre panier, mais aussi ce qu'on aime regarder.</p>
+        </article>
+        <article class="carte">
+          <h3>📡 Les données techniques</h3>
+          <p>Notre adresse IP (un peu comme l'adresse de notre box), le modèle de notre téléphone, et même notre localisation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DÉMO : TES DONNÉES -->
+  <section id="demo" class="section" style="--bg: url('https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?auto=format&fit=crop&w=1800&q=70')">
+    <div class="contenu">
+      <span class="etiquette">À toi de jouer</span>
+      <h2>Ce que ton navigateur sait déjà de toi</h2>
+      <p class="texte-large">Sans que tu aies rien fait, cette page vient de lire ces informations. <strong>Rien n'est envoyé nulle part</strong> : tout reste sur ton appareil. Mais un vrai site, lui, peut les enregistrer.</p>
+      <div class="infos" id="infos"></div>
+      <p class="note">🌍 Il y a une autre donnée que tous les sites reçoivent : <strong>ton adresse IP</strong>. Elle ne peut pas être lue par une page seule, mais chaque site que tu visites la voit.</p>
+    </div>
+  </section>
+
+  <!-- 2. FLUIDIFIER -->
+  <section id="fluidifier" class="section" style="--bg: url('https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1800&q=70')">
+    <div class="contenu">
+      <span class="numero">2</span>
+      <h2>Améliorer et fluidifier la navigation</h2>
+      <div class="cartes">
+        <article class="carte">
+          <h3>⚡ Charger plus vite</h3>
+          <p>Le <span class="def" tabindex="0" data-def="Espace de stockage temporaire sur votre appareil.">cache</span> enregistre les copies de fichiers web des sites pour accélérer le chargement de vos prochaines visites.</p>
+        </article>
+        <article class="carte">
+          <h3>🔑 Rester connecté</h3>
+          <p>Les données de navigation mémorisent aussi vos identifiants pour permettre de rester connecté à vos comptes (e-mails, réseaux sociaux) sans avoir à retaper vos identifiants à chaque changement de page.</p>
+        </article>
+        <article class="carte">
+          <h3>⚙️ Garder vos préférences</h3>
+          <p>Elles conservent vos préférences comme la langue, le thème de l'écran ou le contenu d'un panier d'achat.</p>
+        </article>
+      </div>
+      <figure class="figure">
+        <img src="https://assets.lls.fr/pages/49544956/snt22inf10act4cookies1-v1.svg" alt="Schéma : première connexion au domaine">
+        <img src="https://assets.lls.fr/pages/49544956/snt22inf11act4cookies2-v1.svg" alt="Schéma : connexions suivantes au domaine">
+        <figcaption>Première connexion, puis connexions suivantes à un domaine : le cookie permet au site de vous reconnaître. © Lelivrescolaire.fr</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SCHÉMA DU COOKIE -->
+  <section id="schema" class="section" style="--bg: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=70')">
+    <div class="contenu">
+      <span class="etiquette">Schéma interactif</span>
+      <h2>Le voyage d'un cookie</h2>
+      <div class="cookie-schema" id="cookie-schema" data-etape="1">
+        <div class="acteur">
+          <div class="icone">💻</div><strong>Ton navigateur</strong>
+          <div class="stockage"><small>Stockage</small><i class="cookie-rangee">🍪</i></div>
+        </div>
+        <div class="piste">
+          <div class="message" id="cs-message"></div>
+          <div class="cookie-vol">🍪</div>
+        </div>
+        <div class="acteur">
+          <div class="icone">🌐</div><strong>Le site web</strong>
+          <div class="memoire" id="cs-memoire">📒 Ne te connaît pas</div>
+        </div>
+      </div>
+      <div class="etape-texte"><h3 id="cs-titre"></h3><p id="cs-texte"></p></div>
+      <div class="schema-ctl">
+        <button class="btn-rond" id="cs-prec" aria-label="Étape précédente">◀</button>
+        <div class="points-etapes" id="cs-points"></div>
+        <button class="bouton" id="cs-suiv">Suivant ▶</button>
+        <button class="btn-rond" id="cs-auto" aria-label="Lecture automatique">▶▶</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. PUBLICITE -->
+  <section id="publicite" class="section" style="--bg: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1800&q=70')">
+    <div class="contenu">
+      <span class="numero">3</span>
+      <h2>Cibler la publicité et les contenus</h2>
+      <p class="texte-large">En acceptant les cookies, les <span class="def" tabindex="0" data-def="Intermédiaire commercial qui met en relation les annonceurs (qui veulent faire de la publicité) et les éditeurs de médias (qui ont de l'espace disponible sur leurs sites, applications ou journaux pour afficher ces publicités).">régies publicitaires</span> et les sites analysent les pages que vous visitez et stockent vos centres d'intérêt et vos informations. Elles vous géolocalisent également.</p>
+      <div class="cartes">
+        <article class="carte"><h3>📢 Publicités ciblées</h3><p>Des publicités adaptées à vos centres d'intérêt.</p></article>
+        <article class="carte"><h3>🛍️ Recommandations</h3><p>Des recommandations de produits sur mesure.</p></article>
+        <article class="carte"><h3>📍 Infos locales</h3><p>Des informations locales basées sur vos recherches et votre géolocalisation.</p></article>
+      </div>
+      <p class="texte-large" style="margin-top:28px">Vous avez déjà remarqué&nbsp;? Vous cherchez des chaussures sur Google, et après vous voyez des pubs pour des chaussures partout. Ce n'est pas un hasard&nbsp;: c'est à cause de nos données de navigation.</p>
+      <h3 class="sous-titre">🎯 Teste : la pub qui te suit</h3>
+      <p class="texte-large">Clique sur ce qui t'intéresse. Regarde la publicité changer et ton <strong>profil publicitaire</strong> se remplir. C'est exactement ce que fait un site qui t'a pisté.</p>
+      <div class="pub-demo" id="pub-demo">
+        <div class="pub-gauche">
+          <div class="interets" id="interets">
+            <button data-i="sport">⚽ Sport</button>
+            <button data-i="jeux">🎮 Jeux vidéo</button>
+            <button data-i="voyage">✈️ Voyage</button>
+            <button data-i="chaussures">👟 Chaussures</button>
+            <button data-i="musique">🎧 Musique</button>
+          </div>
+          <div class="profil">
+            <strong>🕵️ Ton profil publicitaire</strong>
+            <p id="profil-texte">Vide pour l'instant.</p>
+          </div>
+          <p class="statut-cookies" id="statut-cookies"></p>
+        </div>
+        <div class="pub-cadre">
+          <span class="pub-label">Publicité fictive</span>
+          <div class="pub-corps" id="pub-corps"></div>
+          <button class="pub-pourquoi" id="pub-pourquoi">ⓘ Pourquoi cette pub ?</button>
+          <p class="pub-explication" id="pub-explication" hidden></p>
+        </div>
+      </div>
+
+      <p class="texte-large alerte">⚠️ Le problème&nbsp;: ces données peuvent être <strong>vendues à d'autres entreprises</strong>. Si quelqu'un les récupère, il peut savoir ce qu'on aime, où on habite, ce qu'on fait toute la journée.</p>
+      <figure class="figure">
+        <img src="https://assets.lls.fr/pages/49544956/snt22inf33actcookieviz-v1.svg" alt="Logiciel CookieViz de la CNIL">
+        <figcaption>Le logiciel CookieViz permet de représenter graphiquement l'ensemble des cookies déposés. © Lelivrescolaire.fr</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- CHIFFRES CLÉS -->
+  <section id="chiffres" class="section" style="--bg: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1800&q=70')">
+    <div class="contenu">
+      <span class="etiquette">Chiffres clés</span>
+      <h2>Ce que dit la loi</h2>
+      <p class="texte-large">En Europe, le <strong>RGPD</strong> encadre l'usage des données personnelles, et la <strong>CNIL</strong> veille à son application en France.</p>
+      <div class="cartes compteurs">
+        <article class="carte"><div class="gros"><span class="compte" data-cible="13">0</span> mois</div><p>Durée de vie maximale recommandée par la CNIL pour un cookie.</p></article>
+        <article class="carte"><div class="gros"><span class="compte" data-cible="6">0</span> mois</div><p>Durée de validité recommandée du consentement aux cookies.</p></article>
+        <article class="carte"><div class="gros"><span class="compte" data-cible="4">0</span> %</div><p>Du chiffre d'affaires mondial : amende maximale possible en cas de non-respect du RGPD.</p></article>
+        <article class="carte"><div class="gros"><span class="compte" data-cible="2018" data-depart="2000">2000</span></div><p>Année de l'entrée en application du RGPD (25 mai 2018).</p></article>
+      </div>
+      <p class="note">Source : CNIL et RGPD (voir la section « Conclusion et sources »).</p>
+    </div>
+  </section>
+
+  <!-- 3. OPTIMISER -->
+  <section id="optimiser" class="section" style="--bg: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1800&q=70')">
+    <div class="contenu">
+      <span class="numero">4</span>
+      <h2>Optimiser les sites web</h2>
+      <p class="texte-large">Les éditeurs de sites utilisent ces données de manière <strong>anonyme</strong> pour connaître le nombre de visiteurs et identifier les pages les plus populaires.</p>
+      <div class="cartes">
+        <article class="carte"><h3>📈 Pages les plus consultées</h3><p>Repérer les pages qui intéressent le plus les visiteurs.</p></article>
+        <article class="carte"><h3>🧭 Parcours des utilisateurs</h3><p>Comprendre comment les visiteurs se déplacent sur le site.</p></article>
+        <article class="carte"><h3>🛠️ Problèmes à corriger</h3><p>Repérer les liens inutilisés, les lenteurs ou les difficultés qui bloquent les utilisateurs.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. DEFINITIONS -->
+  <section id="definitions" class="section" style="--bg: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=70')">
+    <div class="contenu">
+      <span class="numero">5</span>
+      <h2>Définitions</h2>
+      <dl class="definitions">
+        <div class="carte">
+          <dt>Cache</dt>
+          <dd>Espace de stockage temporaire sur votre appareil.</dd>
+        </div>
+        <div class="carte">
+          <dt>Régies publicitaires</dt>
+          <dd>Intermédiaire commercial qui met en relation les annonceurs (qui veulent faire de la publicité) et les éditeurs de médias (qui ont de l'espace disponible sur leurs sites, applications ou journaux pour afficher ces publicités).</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ESPACE POUR LE CONTENU DE PAUL : copier une section ci-dessus et l'ajouter ici -->
+
+  <!-- CONCLUSION -->
+  <section id="conclusion" class="section" style="--bg: url('https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1800&q=70')">
+    <div class="contenu">
+      <h2>Conclusion</h2>
+      <p class="texte-large">Les données de navigation sont utiles, mais il faut faire attention. Il est important de savoir ce que l'on accepte quand on clique sur «&nbsp;Accepter les cookies&nbsp;».</p>
+      <ul class="conseils">
+        <li>🧹 Penser à <strong>supprimer ses cookies</strong></li>
+        <li>🚫 <strong>Refuser les cookies</strong> quand on nous le propose</li>
+        <li>🕶️ Utiliser la <strong>navigation privée</strong> de temps en temps</li>
+      </ul>
+      <h3>Sources</h3>
+      <ul class="sources">
+        <li>Manuel <a href="https://www.lelivrescolaire.fr/manuel/sciences-numeriques-et-technologie-2de-2021" target="_blank" rel="noopener">Sciences numériques et technologie 2de – Lelivrescolaire.fr</a></li>
+        <li><a href="https://www.lelivrescolaire.fr/page/30329383" target="_blank" rel="noopener">Thème 2, activité 4 « Données de navigation » – Lelivrescolaire.fr</a> (schémas)</li>
+        <li>CNIL – <a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a> (cookies et traceurs, RGPD)</li>
+        <li>Photos de fond : <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></li>
+        <!-- Ajouter d'autres sources ici -->
+      </ul>
+    </div>
+  </section>
+
+  <footer>Projet SNT – Classe de seconde · <a href="#" id="revoir-cookies">Revoir le bandeau cookies</a></footer>
+
+
+  <!-- Bandeau cookies (démonstration) -->
+  <div id="bandeau" role="dialog" aria-label="Gestion des cookies" hidden>
+    <div class="bandeau-texte">
+      <strong>🍪 Ce site (fictif) utilise des cookies</strong>
+      <p>Nous et nos partenaires publicitaires aimerions stocker des informations sur ton appareil pour mesurer l'audience et te proposer des publicités personnalisées.</p>
+      <div class="bandeau-options" id="bandeau-options" hidden>
+        <label><input type="checkbox" checked disabled> Cookies nécessaires</label>
+        <label><input type="checkbox" id="opt-audience"> Mesure d'audience</label>
+        <label><input type="checkbox" id="opt-pub"> Publicité personnalisée</label>
+      </div>
+    </div>
+    <div class="bandeau-boutons">
+      <button id="b-param" class="b-sec">Paramétrer</button>
+      <button id="b-refuse" class="b-sec">Tout refuser</button>
+      <button id="b-accepte" class="b-prim">Tout accepter</button>
+    </div>
+  </div>
+  <div id="toast" role="status"></div>
+
+  <!-- Fausse pop-up de pub -->
+  <div id="popup-pub" hidden>
+    <span class="pub-label">Publicité fictive</span>
+    <button id="popup-fermer" aria-label="Fermer la publicité">✕</button>
+    <div class="popup-corps" id="popup-corps">
+      <div class="popup-emoji">🎁</div>
+      <h4>FÉLICITATIONS !!</h4>
+      <p>Tu es le <strong>1 000 000<sup>e</sup> visiteur</strong> : tu as gagné un smartphone !</p>
+      <button class="popup-btn" id="popup-btn">RÉCLAMER MON CADEAU</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
